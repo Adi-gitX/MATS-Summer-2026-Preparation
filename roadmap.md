@@ -1,34 +1,40 @@
-# MATS Summer 2026 — Roadmap & Daily Plan
+# 🗓️ MATS Summer 2026 — Roadmap & Daily Plan
 
-**Current phase**: Additional Evaluations (Late Jan → March)
-**Decision date**: Early April 2026
-**Daily commitment**: 4–6 hours/day
-**Highest-leverage activity**: Research brainstorming practice
+> **Current phase**: Additional Evaluations (Late Jan → March)
+> **Decision date**: Early April 2026
+> **Daily commitment**: 4–6 hours/day
+> **Single highest-leverage activity**: Research brainstorming practice
 
-## Daily Routine Template
+---
 
-Use this every single day. Adjust time blocks as needed.
+## ⏰ Daily Routine Template
 
-### Morning Block (2 hours) — Research Reading
-- Read 1 paper or blog post from the reading list
-- Take notes using the one-pager template
-- Extract: key claims, methods, open questions
+Use this every single day. Adjust time blocks to your schedule.
 
-### Afternoon Block (2–3 hours) — Brainstorming + Skills
-- 30 min: Timed brainstorm exercise (details below)
-- 60 min: Technical skills (ARENA/TransformerLens/code)
-- 60 min: Write up 1 research idea (use idea template)
+```
+┌─────────────────────────────────────────────────────────┐
+│  MORNING BLOCK (2 hours) — Research Reading              │
+│  • Read 1 paper or blog post from today's reading list   │
+│  • Take notes using the one-pager template               │
+│  • Extract: key claims, methods, open questions           │
+├─────────────────────────────────────────────────────────┤
+│  AFTERNOON BLOCK (2–3 hours) — Brainstorming + Skills    │
+│  • 30 min: Timed brainstorm exercise (details below)     │
+│  • 60 min: Technical skills (ARENA/TransformerLens/code) │
+│  • 60 min: Write up 1 research idea (use idea template)  │
+├─────────────────────────────────────────────────────────┤
+│  EVENING BLOCK (1 hour) — Review + Planning              │
+│  • Review today's notes, refine ideas                    │
+│  • Update mentor folders with new material               │
+│  • Plan tomorrow's reading + brainstorm topic            │
+└─────────────────────────────────────────────────────────┘
+```
 
-### Evening Block (1 hour) — Review + Planning
-- Review notes, refine ideas
-- Update mentor folders with new material
-- Plan tomorrow's reading + brainstorm topic
+### Daily Brainstorm Exercise Protocol
 
-## Daily Brainstorm Exercise Protocol
+Every day, do this **timed exercise** (the single most important activity):
 
-Every day, perform this **timed exercise** (priority activity):
-
-1. **Pick a mentor** from the rotation schedule
+1. **Pick a mentor** from the rotation schedule below
 2. **Read their stream description** (2 min)
 3. **Set a 10-minute timer**
 4. **Write down**:
@@ -37,11 +43,13 @@ Every day, perform this **timed exercise** (priority activity):
 5. **Review** (5 min): Which ideas were concrete enough? Where did you get stuck?
 6. **Log** the best idea in that mentor's `20_my_ideas/` folder
 
-## Week-by-Week Plan
+---
+
+## 📅 Week-by-Week Plan
 
 ### Phase 1: Foundation (Week of Feb 9–15)
 
-**Goal**: Cover core reading across both tracks. Warm up brainstorming skills.
+**Goal**: Cover core reading across both tracks. Get brainstorming muscle warmed up.
 
 #### Day 1 (Mon Feb 9) — Megastream + AI Control Foundations
 - **Read**: [Megastream page](https://www.matsprogram.org/stream/megastream) — understand all sub-mentors (Ethan Perez, Buck Shlegeris, Evan Hubinger, Fabien Roger, Joe Benton, Sam Bowman, etc.)
@@ -83,7 +91,7 @@ Every day, perform this **timed exercise** (priority activity):
 - **Read**: Lee Sharkey's Sparse Probing Decomposition (SPD) paper — understand the framework
 - **Read**: [ARC — Competing with Sampling](https://www.alignment.org/blog/competing-with-sampling/) — understand the Matching Sampling Principle (MSP)
   - ARC's goal: outperform random sampling at estimating neural network properties via mechanistic understanding
-  - Current progress: random half-spaces, random MLPs (empirical), trained 2-layer MLPs (in progress)
+  - Current progress: random half-spaces ✓, random MLPs ✓ (empirical), trained 2-layer MLPs (in progress)
 - **Brainstorm topic**: "How would you extend SPD to a new class of model components?"
 - **Skills**: Finish ARENA 1.1 transformer build
 
@@ -102,28 +110,30 @@ Every day, perform this **timed exercise** (priority activity):
 
 | Day | Morning (2h) | Afternoon (2–3h) | Evening (1h) |
 |-----|-------------|-------------------|---------------|
-| Mon | Anthropic Sleeper Agents paper | Brainstorm: Megastream control ideas (3 proposals) | Refine best Megastream idea into elevator pitch |
+| Mon | Anthropic Sleeper Agents paper (model organisms for deception) | Brainstorm: Megastream control ideas (3 proposals) | Refine best Megastream idea into elevator pitch |
 | Tue | Refusal direction ablation paper + Neel's commentary | Mini-project: make a steering vector for GPT-2 Small | Write up as potential work task approach |
 | Wed | Anthropic SAE scaling papers | ARENA 1.3.2 — Sparse Autoencoders | Log SAE-related ideas for Neel's work task |
-| Thu | CoT faithfulness papers | Brainstorm: Fabien Roger ideas (3 proposals) | Write up team-project pitch for Fabien |
-| Fri | Buck Shlegeris AI control research agenda | ARENA 1.4.1 — Activation patching | Practice explaining an experiment design aloud |
-| Sat | Janet Egan: deep dive on global data center buildout | Write 1-page policy analysis: "Remote GPU access in China" | Add to Janet Egan folder |
-| Sun | Review all ideas so far. Rank top 3 per mentor. | Mock brainstorm: random AI safety problem, 10 min | Review recording, identify weak spots |
+| Thu | CoT faithfulness papers (Turpin et al., Lanham et al.) | Brainstorm: Fabien Roger ideas (3 proposals) | Write up team-project pitch for Fabien |
+| Fri | Buck Shlegeris AI control research agenda (full read) | ARENA 1.4.1 — Activation patching | Practice explaining an experiment design aloud (record yourself) |
+| Sat | Janet Egan: deep dive on global data center buildout + TSMC supply chain | Write 1-page policy analysis: "Remote GPU access in China via cloud" | Add to Janet Egan folder |
+| Sun | Review all ideas so far. Rank top 3 per mentor. | Mock brainstorm: have someone give you a random AI safety problem, 10 min to brainstorm | Review recording, identify weak spots |
 
 #### Week of Feb 23–28
 
 | Day | Morning (2h) | Afternoon (2–3h) | Evening (1h) |
 |-----|-------------|-------------------|---------------|
-| Mon | Arthur Conmy: interp evaluation methods, probing | Brainstorm: "How would you test if an interp technique works?" | Log ideas in Arthur Conmy folder |
-| Tue | Emergent misalignment papers | Mini-project: probe a small thinking model's CoT faithfulness | Document findings |
-| Wed | Evals Science stream: monitorability, secret loyalties | Brainstorm: evals-focused ideas (3 proposals) | Cross-reference with Fabien's stream |
-| Thu | Daniel Kokotajlo: re-read AI 2027 with governance lens | Write: "Interventions for key decision points" | Prepare 3 project pitches for Daniel |
-| Fri | Mauricio: read project directions deeply | Write treaty verification technical proposal (2 pages) | Finalize in Mauricio folder |
-| Sat | **Full mock interview day**: 3 mock sessions | Record all sessions. Review. | Note: which follow-up questions stumped you? |
+| Mon | Arthur Conmy: interp evaluation methods, probing, patching, attribution benchmarks | Brainstorm: "How would you test if an interp technique actually works?" (3 proposals) | Log ideas in Arthur Conmy folder |
+| Tue | Emergent misalignment papers (Neel supervised this) | Mini-project: probe a small thinking model's CoT faithfulness (r1 distilled Qwen 1.5B) | Document findings |
+| Wed | Evals Science stream: read about monitorability, secret loyalties, automatic auditing | Brainstorm: evals-focused ideas (3 proposals) | Cross-reference with Fabien's stream for overlap |
+| Thu | Daniel Kokotajlo: re-read AI 2027 with governance lens. List all key decision points. | Write: "What interventions could change outcomes at each decision point?" | Prepare 3 project pitches for Daniel's stream |
+| Fri | Mauricio: read all 3 project directions deeply. Draft proposal for "your own project" option | Write treaty verification technical proposal (2 pages) | Finalize in Mauricio folder |
+| Sat | **Full mock interview day**: 3 mock sessions with a friend/study partner | Record all sessions. Review. | Note: which follow-up questions stumped you? |
+
+---
 
 ### Phase 3: Sharpening & Readiness (Mar 1–31)
 
-**Goal**: Polish top ideas, stay ready for any work test or interview invitation.
+**Goal**: Polish top ideas, stay ready for any work test or interview invitation at a moment's notice.
 
 #### Weekly Structure (Mar 1 onwards)
 
@@ -138,24 +148,26 @@ Every day, perform this **timed exercise** (priority activity):
 
 #### If You Receive a Work Test (e.g., Neel Nanda's)
 1. **Drop everything else immediately**
-2. **Use the FULL allowed time** (12–20 hours)
+2. **Use the FULL allowed time** (12–20 hours). Do NOT submit early.
 3. For Neel's task specifically:
    - Pick a problem from his research directions list that genuinely excites you
-   - Use Cursor + Gemini 2.5 Pro for coding
+   - Use Cursor + Gemini 2.5 Pro for coding (Neel recommends this)
    - Write-up: executive summary (1–3 pages, max 600 words) + graphs
    - Show your work: pivots, dead ends, thought process visible
    - Be skeptical of your own results — analyze critically
    - Quality of problem choice (taste) matters as much as execution
 
 #### If You Receive an Interview Invitation
-1. **Identify which mentor** and review their folder
-2. **Prepare 5 concrete research ideas** for their specific area
+1. **Identify which mentor** and review their folder in this vault
+2. **Prepare 5 concrete research ideas** for their specific area (not just 1)
 3. **Practice the brainstorming flow**: problem → hypothesis → experiment → expected results → limitations → simplest version
 4. **Prepare 3 thoughtful questions** to ask them
 5. **Have a 60-second elevator pitch** for your most exciting idea
 6. **Review their most recent work** — check for papers from the last 3 months
 
-## Brainstorm Topic Bank
+---
+
+## 🧠 Brainstorm Topic Bank
 
 Use these for daily practice. Each maps to at least one mentor stream.
 
@@ -174,7 +186,7 @@ Use these for daily practice. Each maps to at least one mentor stream.
 10. "Build a control evaluation where a scheming model must accomplish a subtask without being caught by a monitor."
 11. "What's the minimum monitor capability needed to make AI control viable? Characterize theoretically."
 12. "Can you build a model organism that exhibits reward hacking in an agentic trajectory, and test monitoring approaches?"
-13. "Design a red-team attack against constitutional classifiers. What's the attack surface?"
+13. "Design a red-team attack against constitutional classifiers (Anthropic's defense). What's the attack surface?"
 14. "Test inverse scaling in test-time compute — do safety properties degrade with more thinking?"
 
 ### Technical Governance (Janet, Mauricio, Daniel K, Nuclear, Federal Insurance)
@@ -191,11 +203,13 @@ Use these for daily practice. Each maps to at least one mentor stream.
 23. "Design an evaluation for whether a model's chain-of-thought is faithful to its actual computation."
 24. "Build a forecasting model for when specific AI capabilities will emerge, based on Epoch AI's compute trend data."
 
-## Neel Nanda's Work Task — Specific Prep Plan
+---
+
+## 📋 Neel Nanda's Work Task — Specific Prep Plan
 
 Since this is your highest-stakes single evaluation, here's a dedicated plan:
 
-### What Neel Evaluates
+### What Neel Evaluates (his own words):
 | Criterion | What it means | How to show it |
 |-----------|--------------|----------------|
 | **Taste** | Interesting, relevant problem choice | Pick from his current 6 research directions, not outdated interests |
@@ -208,24 +222,32 @@ Since this is your highest-stakes single evaluation, here's a dedicated plan:
 | **Creativity** | Novel angles, original experiments | Surprise him with something new |
 | **Practicality** | Hands dirty, running code | Show real results from real models |
 
-### Neel's Current Hot Areas
+### Neel's Current Hot Areas (pick from these):
 1. **Understanding thinking models** — r1 distilled Qwen 1.5B is tractable. We know almost nothing about reasoning model internals.
-2. **SAE fundamental problems** — Feature absorption, whether SAEs learn "right" concepts.
-3. **Model diffing** — What changes during finetuning? Crosscoders.
-4. **Safety-relevant behavior** — Alignment faking, user modeling, deception.
-5. **Being useful** — Beat non-interp baselines with interp tools.
+2. **SAE fundamental problems** — Feature absorption, whether SAEs learn "right" concepts, whether interpretations are correct. Fix them or show they can't be fixed.
+3. **Model diffing** — What changes during finetuning? Crosscoders between base and finetuned models.
+4. **Safety-relevant behavior** — Alignment faking, user modeling, deception, emergent misalignment in real models.
+5. **Being useful** — Beat non-interp baselines with interp tools in a fair fight.
 6. **Testing fundamental assumptions** — Do the scientific assumptions behind mech interp actually hold?
 
-### Execution Plan (12–20 hours)
+### Execution Plan (12–20 hours):
+```
+Hours 1–2:   Problem selection. Read Neel's research directions again.
+             Pick ONE specific, well-scoped question.
+Hours 3–8:   Core experiments. Use Cursor + Gemini 2.5 Pro.
+             Get TransformerLens working. Run experiments. Get results.
+Hours 9–12:  Analysis & skepticism. What do results mean?
+             Alternative explanations? Null hypothesis tests?
+Hours 13–16: Write-up. Executive summary first (600 words max).
+             Then full write-up with graphs. Make graphs GOOD.
+Hours 17–18: Polish. Proofread. Check that someone unfamiliar
+             could follow your reasoning. Optional: Colab notebook.
+Hours 19–20: Buffer for debugging, polish, or additional experiments.
+```
 
-- **Hours 1–2**: Problem selection. Read Neel's research directions again. Pick ONE specific, well-scoped question.
-- **Hours 3–8**: Core experiments. Use Cursor + Gemini 2.5 Pro. Get TransformerLens working. Run experiments. Get results.
-- **Hours 9–12**: Analysis & skepticism. What do results mean? Alternative explanations? Null hypothesis tests?
-- **Hours 13–16**: Write-up. Executive summary first (600 words max). Then full write-up with graphs.
-- **Hours 17–18**: Polish. Proofread. Check that someone unfamiliar could follow your reasoning.
-- **Hours 19–20**: Buffer for debugging, polish, or additional experiments.
+---
 
-## Key Timeline
+## 📅 Key Timeline
 
 | Date | Event | Your Action |
 |------|-------|-------------|
@@ -235,9 +257,11 @@ Since this is your highest-stakes single evaluation, here's a dedicated plan:
 | **Mar 1–31** | Sharpening phase | Polish ideas, mock interviews, publish something |
 | **Any time Feb–Mar** | Work test / interview invitation | **Drop everything. Focus 100%.** |
 | **Early April** | Final decisions | — |
-| **Early June** | Program starts | — |
+| **Early June** | Program starts (Berkeley & London) | — |
 
-## Mentor Rotation for Daily Brainstorms
+---
+
+## 📝 Mentor Rotation for Daily Brainstorms
 
 Cycle through these to ensure you're prepared across all streams:
 
@@ -248,17 +272,21 @@ Cycle through these to ensure you're prepared across all streams:
 | 3 | Megastream | Neel Nanda | Fabien Roger | Janet Egan | Daniel K. | (Mock interviews) | (Mock interviews) |
 | 4+ | Repeat, focusing on mentors where you have interviews scheduled |
 
-## Success Criteria
+---
+
+## 🏁 Success Criteria
 
 Before any interview or work test, confirm:
 
 - [ ] I can brainstorm 3 concrete research ideas in this mentor's area in 10 minutes
 - [ ] For each idea, I can describe: hypothesis, experiment, expected results, limitations, simplest version
-- [ ] I know this mentor's CURRENT research interests
+- [ ] I know this mentor's CURRENT research interests (not just past work)
 - [ ] I have 3 thoughtful questions to ask them
 - [ ] I have a 60-second elevator pitch for my best idea
 - [ ] I've read their 2–3 most recent papers/posts
 - [ ] I can explain how my background connects to their work
 - [ ] I've practiced explaining an experiment design aloud and it sounds clear
 
-*This roadmap is a living document. Update priorities as interviews are scheduled.*
+---
+
+*This roadmap is a living document. Update priorities as interviews are scheduled. See individual mentor folders for detailed prep material.*
