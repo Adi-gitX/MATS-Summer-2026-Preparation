@@ -44,31 +44,32 @@ Every public account converges on one point: **the dominant interview format is 
 
 ## My Mentor Targets
 
+
 ### Empirical Track
 
 | Priority | Mentor/Stream | Focus | Format | Difficulty |
 |----------|--------------|-------|--------|-----------|
-| High | **Megastream** (Anthropic/OpenAI/Redwood) | AI control, scalable oversight, model organisms, security | Interview → Project Pitch Session | Very High |
-| High | **Neel Nanda** (Google DeepMind) | Pragmatic mech interp, thinking models, applied safety | **Work task only** (12–20 hrs, NO interview) | Very High |
-| Medium | **Fabien Roger** (Anthropic) | CoT monitoring, scheming detection, AI control | Interview (team-based projects) | High |
-| Medium | **Arthur Conmy** | Evaluating interpretability, benchmarking | Interview (also picks from Neel's pool) | High |
-| Medium | **Lee Sharkey** | Mech interp methods, SPD framework | Interview | High |
-| Low | **ARC** | Mathematical mechanistic explanation, MSP | Interview (math-heavy) | High |
-| Low | **Evals Science** | Model evaluations, monitorability, alignment evals | Interview (team-based) | Medium-High |
-| Low | **Scalable Oversight & Control** | Model organisms, training procedures, safety cases | Interview | Medium-High |
-| Low | **Epoch AI** | AI forecasting, compute trends, data analysis | Interview | Medium |
+| High | [**Megastream**](mentors/Megastream) (Anthropic/OpenAI/Redwood) | AI control, scalable oversight, model organisms, security | Interview → Project Pitch Session | Very High |
+| High | [**Neel Nanda**](mentors/Neel_Nanda) (Google DeepMind) <br> [X](https://twitter.com/NeelNanda5) \| [GH](https://github.com/neelnanda-io) \| [Web](https://www.neelnanda.io/) | Pragmatic mech interp, thinking models, applied safety | **Work task only** (12–20 hrs, NO interview) | Very High |
+| Medium | [**Fabien Roger**](mentors/Fabien_Roger) (Anthropic) <br> [GH](https://github.com/FabienRoger) \| [LI](https://www.linkedin.com/in/fabien-roger-29243a1b9) | CoT monitoring, scheming detection, AI control | Interview (team-based projects) | High |
+| Medium | [**Arthur Conmy**](mentors/Arthur_Conmy) <br> [GH](https://github.com/ArthurConmy) \| [LI](https://www.linkedin.com/in/arthur-conmy-a029211a8) | Evaluating interpretability, benchmarking | Interview (also picks from Neel's pool) | High |
+| Medium | [**Lee Sharkey**](mentors/Lee_Sharkey) <br> [X](https://twitter.com/leedsharkey) \| [GH](https://github.com/leesharkey) | Mech interp methods, SPD framework | Interview | High |
+| Low | [**ARC**](mentors/ARC) <br> [Web](https://alignment.org) | Mathematical mechanistic explanation, MSP | Interview (math-heavy) | High |
+| Low | [**Evals Science**](mentors/Evals_Science) | Model evaluations, monitorability, alignment evals | Interview (team-based) | Medium-High |
+| Low | [**Scalable Oversight & Control**](mentors/Scalable_Oversight_Control) | Model organisms, training procedures, safety cases | Interview | Medium-High |
+| Low | [**Epoch AI**](mentors/Epoch_AI) <br> [X](https://twitter.com/EpochAIResearch) \| [Web](https://epoch.ai) | AI forecasting, compute trends, data analysis | Interview | Medium |
 
 ### Technical Governance Track
 
 | Priority | Mentor/Stream | Focus | Format | Difficulty |
 |----------|--------------|-------|--------|-----------|
-| High | **Janet Egan** | Compute geopolitics, data centers, US-China | Interview + writing | Medium |
-| High | **Mauricio Baker** | Treaty verification, metascience, job-loss tracking | Interview (scholars can propose projects) | Medium |
-| Medium | **Daniel Kokotajlo (AI 2027)** | Scenario forecasting, governance decision points | Interview | Medium |
-| Medium | **Actionable Tech Gov** | Papers actionable for AGI companies | Interview (writing-heavy) | Medium |
-| Low | **Cas TechGov** | AI control (London, academic collab) | Interview | Medium |
-| Low | **Nuclear/Escalation** | AI in nuclear C2, escalation dynamics | Interview | Medium |
-| Low | **Federal Insurance** | Mechanism design for AI catastrophe backstop | Interview | Medium |
+| High | [**Janet Egan**](mentors/Janet_Egan) <br> [X](https://twitter.com/janet_e_egan) | Compute geopolitics, data centers, US-China | Interview + writing | Medium |
+| High | [**Mauricio Baker**](mentors/Mauricio_TechGov) | Treaty verification, metascience, job-loss tracking | Interview (scholars can propose projects) | Medium |
+| Medium | [**Daniel Kokotajlo (AI 2027)**](mentors/Daniel_Kokotajlo_AI2027) <br> [Web](https://ai-2027.com) | Scenario forecasting, governance decision points | Interview | Medium |
+| Medium | [**Actionable Tech Gov**](mentors/Actionable_Tech_Gov) | Papers actionable for AGI companies | Interview (writing-heavy) | Medium |
+| Low | [**Cas TechGov**](mentors/Cas_TechGov) <br> [Web](https://www.cs.cmu.edu/~coesterh/) | AI control (London, academic collab) | Interview | Medium |
+| Low | [**Nuclear/Escalation**](mentors/Nuclear_Escalation) | AI in nuclear C2, escalation dynamics | Interview | Medium |
+| Low | [**Federal Insurance**](mentors/Federal_Insurance) | Mechanism design for AI catastrophe backstop | Interview | Medium |
 
 ## Essential Quick Links
 
@@ -204,4 +205,32 @@ Every public account converges on one point: **the dominant interview format is 
 | Undersell relevant experience | ML research experience relevant to mentor's area should be front and center |
 | Submit work tests early | Use the full allowed time |
 
-*Last updated: Feb 9, 2026. See `roadmap.md` for the day-by-day execution plan.*
+
+### Additional Mentors & Streams
+| Mentor/Stream | Focus | Directory Link |
+|--------------|-------|----------------|
+| **He He** <br> [Web](https://hhexiy.github.io/) | Alignment, NLP | [Link](mentors/He_He) |
+| **BlackBox Scheming Monitoring** | Scheming evaluations | [Link](mentors/BlackBox_Scheming_Monitoring) |
+| **Reward Hacking Monitoring** | Reward hacking evaluations | [Link](mentors/Reward_Hacking_Monitoring) |
+
+*Note: Access individual mentor directories for specific resources and notes.*
+
+## Contributing
+
+We welcome contributions! If you have any resources that will help others, want to fix an issue, or update existing content, you are free to contribute.
+
+### Guidelines
+1.  **Branch Naming Convention**: Please use the following format for your branches:
+    `<yourname>-ticketname/ticketid`
+    Examples:
+    - `adi-fix-typo/101`
+    - `johndoe-add-resource/202`
+
+2.  **Process**:
+    - Create a new branch with the naming convention above.
+    - Make your changes.
+    - Submit a Pull Request describing your contribution.
+
+Make this better and let's do this! 🚀
+
+*Last updated: Feb 10, 2026. See `roadmap.md` for the day-by-day execution plan.*
