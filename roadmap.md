@@ -102,6 +102,8 @@ Every day, do this **timed exercise** (the single most important activity):
 - **Brainstorm topic**: "Design a technical verification mechanism for AI training compute caps in an international treaty."
 - **Skills**: Write a 1-page policy memo on AI treaty verification
 
+---
+
 ### Phase 2: Deep Dives (Feb 16–28)
 
 **Goal**: Go deep on your top 4–6 mentors. Produce 3–5 concrete research proposals per mentor.
