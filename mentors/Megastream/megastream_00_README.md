@@ -54,6 +54,7 @@ Core qualities:
 ## 2. The Mentors
 
 ### 2.1 Ethan Perez (Anthropic)
+**Links**: [Web](https://ethanperez.net) | [GH](https://github.com/ethanjperez) | [X](https://twitter.com/EthanJPerez)
 
 **Role**: Leads the adversarial robustness team at Anthropic.
 
@@ -69,6 +70,7 @@ Core qualities:
 ---
 
 ### 2.2 Fabien Roger (Anthropic)
+**Links**: [GH](https://github.com/FabienRoger) | [LI](https://www.linkedin.com/in/fabien-roger-29243a1b9)
 
 **Role**: AI safety researcher at Anthropic; previously Redwood Research.
 
@@ -81,6 +83,7 @@ Core qualities:
 ---
 
 ### 2.3 Joe Benton (Anthropic)
+**Links**: [Web](https://joejbenton.com) | [X](https://twitter.com/JoeJBenton) | [GH](https://github.com/JoeJBenton)
 
 **Role**: Helps manage the scalable oversight team at Anthropic's Alignment Science division.
 
@@ -103,6 +106,7 @@ Core qualities:
 ---
 
 ### 2.4 Buck Shlegeris (Redwood Research)
+**Links**: [GH](https://github.com/bshlgrs) | [Web](https://redwoodresearch.org)
 
 **Role**: Founder and CEO of Redwood Research.
 
@@ -125,6 +129,7 @@ Core qualities:
 ---
 
 ### 2.5 Evan Hubinger (Anthropic)
+**Links**: [X](https://twitter.com/EvanHub) | [GH](https://github.com/evhub)
 
 **Role**: Leads Alignment Stress-Testing at Anthropic.
 
@@ -159,6 +164,7 @@ Core qualities:
 ---
 
 ### 2.7 Micah Carroll (OpenAI)
+**Links**: [Web](https://micahcarroll.github.io/) | [GH](https://github.com/micahcarroll)
 
 **Role**: Member of Technical Staff on OpenAI's safety team.
 
@@ -167,6 +173,7 @@ Core qualities:
 ---
 
 ### 2.8 Nicholas Carlini (Anthropic)
+**Links**: [Web](https://nicholas.carlini.com) | [GH](https://github.com/carlini)
 
 **Role**: Researcher at the intersection of machine learning and computer security at Anthropic.
 
@@ -175,6 +182,7 @@ Core qualities:
 ---
 
 ### 2.9 Sam Bowman (Anthropic)
+**Links**: [X](https://twitter.com/sleepinyourhat) | [GH](https://github.com/sleepinyourhat) | [Web](https://cims.nyu.edu/~sbowman/)
 
 **Role**: Leads a research group on AI alignment and welfare at Anthropic. On leave from NYU as Associate Professor of Computer Science and Data Science.
 
@@ -191,6 +199,7 @@ Core qualities:
 ---
 
 ### 2.11 Stephen McAleer (Anthropic)
+**Links**: [Web](https://www.stephenmcaleer.com) | [GH](https://github.com/stephen-mcaleer)
 
 **Role**: Member of Technical Staff on the Alignment Science team at Anthropic.
 
